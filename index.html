@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dudu Ebooks — Produtividade, Finanças, Marketing e IA</title>
   <meta name="description" content="E-books de produtividade, finanças, marketing digital e inteligência artificial. Transforme sua vida e seus resultados com conteúdo de alto valor.">
+  <meta name="theme-color" content="#1e3a5f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dudu Ebooks — Produtividade, Finanças, Marketing e IA">
+  <meta property="og:description" content="E-books de produtividade, finanças, marketing digital e inteligência artificial. Pagamento único, acesso imediato.">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231e3a5f'/%3E%3Ctext x='50' y='68' font-size='55' text-anchor='middle' fill='%23f59e0b' font-family='Georgia'%3ED%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
@@ -1598,6 +1605,30 @@
 
     /* Selection */
     ::selection { background: var(--primary); color: white; }
+
+    /* ===== MELHORIAS 25/12/2026 ===== */
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .trust-bar { display:flex; flex-wrap:wrap; gap:.75rem 2rem; justify-content:center; padding:1rem; background:var(--primary-dark); color:#e2e8f0; font-size:.9rem; }
+    .trust-bar i { color:var(--accent-light); margin-right:.4rem; }
+    .sticky-cta { display:none; }
+    @media (max-width: 768px) {
+      .sticky-cta { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:999; padding:.75rem 1rem calc(.75rem + env(safe-area-inset-bottom)); background:rgba(255,255,255,.96); backdrop-filter:blur(10px); box-shadow:0 -4px 20px rgba(30,58,95,.15); }
+      .sticky-cta a { flex:1; text-align:center; background:var(--accent); color:#fff; font-weight:700; padding:.9rem; border-radius:.75rem; text-decoration:none; }
+      body { padding-bottom: 5.5rem; }
+    }
+    #backTop { position:fixed; right:1rem; bottom:6rem; z-index:998; width:2.75rem; height:2.75rem; border:none; border-radius:50%; background:var(--primary); color:#fff; cursor:pointer; opacity:0; pointer-events:none; transition:opacity .3s; box-shadow:0 4px 14px rgba(30,58,95,.35); }
+    #backTop.show { opacity:1; pointer-events:auto; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } * { transition:none !important; animation:none !important; } }
+
+    .highlight { background:linear-gradient(90deg,var(--accent),var(--accent-light)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .combo { background:linear-gradient(135deg,var(--primary-dark),var(--primary)); color:#fff; border-radius:1.5rem; padding:2.5rem; text-align:center; margin:3rem auto; max-width:900px; box-shadow:0 20px 50px rgba(15,31,51,.35); }
+    .combo h2 { font-family:'Playfair Display',serif; font-size:2rem; margin-bottom:.75rem; }
+    .combo .combo-price { font-size:2.75rem; font-weight:800; color:var(--accent-light); }
+    .combo .combo-old { text-decoration:line-through; opacity:.7; font-size:1.15rem; }
+    .combo ul { list-style:none; margin:1.25rem auto; max-width:520px; text-align:left; }
+    .combo li { padding:.35rem 0; } .combo li i { color:var(--success); margin-right:.5rem; }
+    .combo a.btn-combo { display:inline-block; margin-top:1rem; background:var(--accent); color:#fff; font-weight:800; padding:1rem 2.25rem; border-radius:.85rem; text-decoration:none; font-size:1.05rem; }
+    .whats-float { position:fixed; left:1rem; bottom:6rem; z-index:998; width:3.25rem; height:3.25rem; border-radius:50%; background:#25d366; color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.6rem; text-decoration:none; box-shadow:0 6px 18px rgba(0,0,0,.3); }
   </style>
 </head>
 <body>
@@ -1639,11 +1670,11 @@
           <i class="fas fa-sparkles"></i>
           Conteúdo de alto valor para transformar sua vida
         </div>
-        <h1>Conhecimento que <span class="highlight">multiplica</span> resultados</h1>
+        <h1>Aprenda hoje. <span class="highlight">Aplique amanhã.</span> Colha o resultado.</h1>
         <p>
           E-books especializados em <strong>produtividade</strong>, <strong>finanças</strong>, 
           <strong>marketing digital</strong> e <strong>inteligência artificial</strong>. 
-          Aprenda, aplique e transforme seus resultados.
+          Conteúdo direto ao ponto, sem enrolação: você lê em poucas horas e já sai aplicando. Acesso imediato após o pagamento.
         </p>
         <div class="hero-buttons">
           <a href="#ebooks" class="btn btn-primary" onclick="scrollToSection(event, '#ebooks')">
@@ -1683,7 +1714,13 @@
   </section>
 
   <!-- EBOOKS -->
-  <section class="section ebooks-section" id="ebooks">
+    <div class="trust-bar" aria-label="Garantias da loja">
+    <span><i class="fas fa-bolt"></i>Acesso imediato após o pagamento</span>
+    <span><i class="fas fa-shield-halved"></i>Compra segura via Kiwify</span>
+    <span><i class="fas fa-rotate-left"></i>Garantia de 7 dias</span>
+    <span><i class="fas fa-infinity"></i>Atualizações gratuitas</span>
+  </div>
+<section class="section ebooks-section" id="ebooks">
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Nosso Catálogo</span>
@@ -2170,7 +2207,24 @@
   </section>
 
   <!-- FAQ -->
-  <section class="section faq-section" id="faq">
+    <section class="container" aria-label="Combo completo">
+    <div class="combo">
+      <h2>Combo Completo Dudu Ebooks</h2>
+      <p>Os 5 e-books juntos, pra você dominar produtividade, finanças, marketing e IA de uma vez.</p>
+      <ul>
+        <li><i class="fas fa-check"></i>Sistema de Alta Performance</li>
+        <li><i class="fas fa-check"></i>Patrimônio em Construção</li>
+        <li><i class="fas fa-check"></i>Marketing IA</li>
+        <li><i class="fas fa-check"></i>Renda Extra Estratégica</li>
+        <li><i class="fas fa-check"></i>IA Revenue Engine</li>
+      </ul>
+      <p><span class="combo-old">De R$ 453,50</span></p>
+      <p class="combo-price">R$ 197,00</p>
+      <p>pagamento único · acesso imediato · garantia de 7 dias</p>
+      <a class="btn-combo" href="#contato">Quero o combo completo</a>
+    </div>
+  </section>
+<section class="section faq-section" id="faq">
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Perguntas Frequentes</span>
@@ -2681,5 +2735,11 @@
       }
     }
   </script>
+  <div class="sticky-cta"><a href="#ebooks">Ver e-books a partir de R$ 47</a></div>
+  <button id="backTop" aria-label="Voltar ao topo" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-arrow-up"></i></button>
+  <script>
+    window.addEventListener('scroll', function(){ document.getElementById('backTop').classList.toggle('show', window.scrollY > 600); }, {passive:true});
+  </script>
+  <a class="whats-float" href="https://wa.me/5567998528008?text=Ol%C3%A1!%20Vim%20pelo%20site%20Dudu%20Ebooks%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><i class="fab fa-whatsapp"></i></a>
 </body>
 </html>
